@@ -1,0 +1,5 @@
+## 2.1 Establishing functions
+    Table 1: List of all identified functions
+|Sl No.| Functions|
+|------|----------|
+|1.|
