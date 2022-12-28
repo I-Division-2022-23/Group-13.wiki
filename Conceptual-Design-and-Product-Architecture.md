@@ -27,14 +27,13 @@
 
 
 
-##2.5 Establishing Means- Morphological chart
+## 2.5 Establishing Means - Morphological Chart
 |Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 |----|-------|-------------|---------|--------|---------|
 |1.  |Sensing Obstacles|<img src="https://user-images.githubusercontent.com/120239890/209831233-1b691ecb-a047-4c89-8440-d97897ff5aec.jpg" width=100 height=100>  Infrared Sensor|<img src="https://user-images.githubusercontent.com/120239890/209831490-6cb05846-8247-4498-85de-a5fb4c82b7b9.jpg" width=100       height=100>  Proximity Sensor|<img src="https://user-images.githubusercontent.com/120239890/209831825-f19233da-8eb9-431b-9e92-ba1de57106e0.jpg" width=100 height=100>    Ultra Sensor|            |
 |2.|Robot Movement|<img src ="https://user-images.githubusercontent.com/120239890/209832583-0708347c-b1a3-48a5-ab27-278c18f0a5b6.jpg"  width=100 height=100>  4nema Sensor|<img src ="https://user-images.githubusercontent.com/120239890/209832822-697c5ed7-dbe7-4f73-8445-067ba9da3c52.jpg"  width=100 height=100>  DC Motor|     |       |
 |3.|Pen Mechanism|<img src ="https://user-images.githubusercontent.com/120239890/209833235-8ddff1d3-3b1f-44ac-905f-00f1bf380779.jpg"  width=100 height=100>   Edge Clamping|<img src ="https://user-images.githubusercontent.com/120239890/209833917-e2c1b605-0eed-43b7-9da8-5b3fe7644745.jpg"  width=100 height=100>  Robotic Clamp|     |    |
-|4. |Process Completion Indicator|<img src ="https://user-images.githubusercontent.com/120239890/209834506-551f269a-54b9-45fa-a94e-a64aca643fc7.jpg" width=100 height=100>  LED Light Blink|<img src ="https://user-images.githubusercontent.com/120239890/209835167-de206600-472d-4cc0-847c-d2521ec84a8d.jpg" width=100 height=100>  LED Screen Display|      |    | 
-
+|4. |Process Completion Indicator|<img src ="https://user-images.githubusercontent.com/120239890/209834506-551f269a-54b9-45fa-a94e-a64aca643fc7.jpg" width=100 height=100>  LED Light Blink|<img src ="https://user-images.githubusercontent.com/120239890/209835167-de206600-472d-4cc0-847c-d2521ec84a8d.jpg" width=100 height=100>  LED Screen Display|<img src ="https://user-images.githubusercontent.com/120239890/209846223-3db84925-69ce-47c4-8366-7a1b17b429e2.jpg"  width=100 height =100>   Buzzer|   |
 
 
 
@@ -60,5 +59,8 @@
 
 ### Design 3- Yuvaraj Paragond
 <img src="https://user-images.githubusercontent.com/120305777/209838707-56954f4c-c2dc-43f4-83ea-1920fbf4298d.jpeg" width=500 height=400>
+
+### Design 4- Bhoomika Patil
+<img src ="https://user-images.githubusercontent.com/120239890/209846843-cfdd9733-17ab-42e7-bf3d-291578762a61.jpg" width=500 height=400>
 
  
