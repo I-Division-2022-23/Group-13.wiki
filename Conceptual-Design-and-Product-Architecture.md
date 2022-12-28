@@ -14,64 +14,7 @@
 
 <img src="https://user-images.githubusercontent.com/118811858/209690179-5f2a7035-e0f4-4050-a85f-f2b0538bdc59.jpeg" >
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Function Clustering
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Sub Systems Identified
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -99,4 +42,6 @@
 
 
 
-## Concept Generation
+## Concept Design for the Robot
+### Design 1- Varda Kamat
+<img src="https://user-images.githubusercontent.com/118811858/209837371-b9e60095-3302-4dd8-a0d0-06a8e49e1e0f.jpeg" width=500 height=400>
