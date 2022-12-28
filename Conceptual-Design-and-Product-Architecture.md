@@ -15,6 +15,15 @@
 <img src="https://user-images.githubusercontent.com/118811858/209690179-5f2a7035-e0f4-4050-a85f-f2b0538bdc59.jpeg" >
 
 ## Function Clustering
+![WhatsApp Image 2022-12-28 at 4 50 56 PM](https://user-images.githubusercontent.com/118811858/209836844-b9179471-d301-4eef-9da7-695d89070469.jpeg)
+
+
+## Sub Systems Identified
+
+1. Holding pencil Unit
+2. Mechanism Unit
+3. Interface Unit
+4. Casing
 
 
 
@@ -45,3 +54,7 @@
 ## Concept Design for the Robot
 ### Design 1- Varda Kamat
 <img src="https://user-images.githubusercontent.com/118811858/209837371-b9e60095-3302-4dd8-a0d0-06a8e49e1e0f.jpeg" width=500 height=400>
+
+### Design 2- Srushti R M
+<img src="https://user-images.githubusercontent.com/120645021/209838115-d6cc8cd6-238b-4a6c-8f16-a856eaab7726.jpeg" width=500 height=400>
+
