@@ -14,20 +14,6 @@
 
 <img src="https://user-images.githubusercontent.com/118811858/209690179-5f2a7035-e0f4-4050-a85f-f2b0538bdc59.jpeg" >
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Function Clustering
 
 <img src="https://user-images.githubusercontent.com/120645021/209833542-4c916344-0d5c-44f7-bd13-4e0c7730b1f9.jpeg">
@@ -58,4 +44,7 @@
 
 
 
-## Concept Generation
+## Concept Design for our robot
+### Design 1- Srushti R M
+<img src="https://user-images.githubusercontent.com/120645021/209834497-d0f7db9c-abe5-45b5-bffc-7f5057b01448.jpeg" width=500 height=400>
+
