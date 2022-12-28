@@ -30,50 +30,13 @@
 
 ## Function Clustering
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img src="https://user-images.githubusercontent.com/120645021/209833542-4c916344-0d5c-44f7-bd13-4e0c7730b1f9.jpeg">
 
 ## Sub Systems Identified
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1. Holding Pencil Unit
+2. Mechanism Unit
+3. Interfere Unit
+4. Casing
 
 ## Establishing Means- Morphological chart
 
