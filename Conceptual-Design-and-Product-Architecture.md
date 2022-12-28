@@ -58,3 +58,7 @@
 ### Design 2- Srushti R M
 <img src="https://user-images.githubusercontent.com/120645021/209838115-d6cc8cd6-238b-4a6c-8f16-a856eaab7726.jpeg" width=500 height=400>
 
+### Design 3- Yuvaraj Paragond
+<img src="https://user-images.githubusercontent.com/120305777/209838707-56954f4c-c2dc-43f4-83ea-1920fbf4298d.jpeg" width=500 height=400>
+
+
