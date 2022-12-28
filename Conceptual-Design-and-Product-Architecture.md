@@ -14,17 +14,41 @@
 
 <img src="https://user-images.githubusercontent.com/118811858/209690179-5f2a7035-e0f4-4050-a85f-f2b0538bdc59.jpeg" >
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Function Clustering
 
-<img src="https://user-images.githubusercontent.com/120645021/209833542-4c916344-0d5c-44f7-bd13-4e0c7730b1f9.jpeg">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Sub Systems Identified
-1. Holding Pencil Unit
-2. Mechanism Unit
-3. Interfere Unit
-4. Casing
-
-## Establishing Means- Morphological chart
 
 
 
@@ -44,7 +68,35 @@
 
 
 
-## Concept Design for our robot
-### Design 1- Srushti R M
-<img src="https://user-images.githubusercontent.com/120645021/209834497-d0f7db9c-abe5-45b5-bffc-7f5057b01448.jpeg" width=500 height=400>
 
+
+
+
+
+
+
+##2.5 Establishing Means- Morphological chart
+|Sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
+|----|-------|-------------|---------|--------|---------|
+|1.  |Sensing Obstacles|![1000000082](https://user-images.githubusercontent.com/120239890/209831233-1b691ecb-a047-4c89-8440-d97897ff5aec.jpg) Infrared Sensor|![1000000090](https://user-images.githubusercontent.com/120239890/209831490-6cb05846-8247-4498-85de-a5fb4c82b7b9.jpg)      Proximity Sensor|![1000000092](https://user-images.githubusercontent.com/120239890/209831825-f19233da-8eb9-431b-9e92-ba1de57106e0.jpg)Ultra Sensor|            |
+|2.|Robot Movement|![1000000094](https://user-images.githubusercontent.com/120239890/209832583-0708347c-b1a3-48a5-ab27-278c18f0a5b6.jpg) 4nema Sensor|![1000000096](https://user-images.githubusercontent.com/120239890/209832822-697c5ed7-dbe7-4f73-8445-067ba9da3c52.jpg) DC Motor|     |       |
+|3.|Pen Mechanism|![1000000086](https://user-images.githubusercontent.com/120239890/209833235-8ddff1d3-3b1f-44ac-905f-00f1bf380779.jpg)  Edge Clamping|![1000000088](https://user-images.githubusercontent.com/120239890/209833917-e2c1b605-0eed-43b7-9da8-5b3fe7644745.jpg) Robotic Clamp|     |    |
+|4. |Process Completion Indicator|![1000000084](https://user-images.githubusercontent.com/120239890/209834506-551f269a-54b9-45fa-a94e-a64aca643fc7.jpg) LED Light Blink| ![1000000079](https://user-images.githubusercontent.com/120239890/209835167-de206600-472d-4cc0-847c-d2521ec84a8d.jpg)  LED Screen Display|      |    | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Concept Generation
