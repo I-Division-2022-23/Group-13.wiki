@@ -63,4 +63,30 @@
 ### Design 4- Bhoomika Patil
 <img src ="https://user-images.githubusercontent.com/120239890/209846843-cfdd9733-17ab-42e7-bf3d-291578762a61.jpg" width=500 height=400>
 
+# Pugh Chart
+
+|Sl No| Design Objectives   | Weights|
+|-----|------|---------|
+|1.| Safety| 6|
+|2.| Aesthetics| 5|
+|3.| Ease of use| 8|
+|4.| Portability| 5|
+|5.| Use of standard parts| 7|
+|6.| Cost| 5|
+|7.| Space| 4|
+
+
+|Design objectives| Weight| Design 1| Design 2| Design 3| Design 4|
+|---------------|-------|------|--------|---------|--------|
+| Safety| 6| 0| +| Datum| +|
+| Aesthetics| 5|+|++| Datum|+|
+| Ease of use| 8| -|++| Datum|+|
+| Portability| 5| -|-| Datum|-|
+| Use of standard parts| 7| -|++| Datum| +|
+| Cost| 5| 0| -| Datum| -|
+| Space| 4| 0| -| Datum| -|
+|+ Score| | 5| 46| 0 | 26|
+|- Score| | 23| 14| 0| 14|
+| Total| | -18| 32| 0| 12|
+
  
